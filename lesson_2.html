@@ -16,6 +16,7 @@
             margin: 20px;
             font-size: 20px;
             text-align: center;
+            cursor: pointer;
         }
         .button:hover{
             opacity: 0.8;
@@ -34,13 +35,17 @@
             margin: 20px;
             font-size: 20px;
             text-align: center;
-            
+            transition: background-color 0.15s,color 0.15s;
+            cursor: pointer;
         }
+            
+        
         .join:hover{
             background-color: skyblue;
             color:white;
-            transition: background-color 0.15s,color 2s;
+
         }
+           
         .tweet{
             background-color: hsl(197, 97%, 24%);
             color: white;
@@ -53,7 +58,11 @@
             border: none;
             cursor: pointer;
             margin-top: 15px;
-            box-shadow: none;
+            transition: box-shadow 0.15s;
+            
+        }
+        .tweet:hover{
+            box-shadow: 10px 10px 10px  rgba(0,0,0,0.15);
         }
     </style>
     <head>
